@@ -18,7 +18,7 @@
                              alt="{{ $item->nama_produk }}"
                              style="height: 200px; object-fit: cover;">
                     @else
-                        <img src="https://via.placeholder.com/300x200?text=Tidak+Ada+Foto"
+                        <img src="c:\Users\ASUS\OneDrive\Pictures\download.jpg"
                              class="card-img-top"
                              alt="No Image"
                              style="height: 200px; object-fit: cover;">
